@@ -10,9 +10,9 @@
     data.entry?.summary ||
       data.entry?.title ||
       ({
-        Projects: 'Software projects from Executive Functions LLC.',
+        Projects: 'Software projects from Executive Functions.',
         Portfolio: 'Professional and academic work by Grant Weldon.',
-        Blog: 'Writing from Executive Functions LLC.',
+        Blog: 'Writing from Executive Functions.',
       }[data.title] ??
         'Right-sized solutions for everyday burdens.'),
   )
@@ -41,7 +41,7 @@
   {#if data.path === '/'}
     <section class="hero">
       <div class="intro">
-        <p>Executive Functions LLC</p>
+        <p>Executive Functions OH LLC</p>
         <span>Software studio &amp; publisher</span>
       </div>
       <h1>Why be frustrated<br /> when you can be<br /> ƒ<small>(x)</small>nctional?</h1>
