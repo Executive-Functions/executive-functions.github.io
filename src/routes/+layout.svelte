@@ -16,7 +16,7 @@
 <main id="main">{@render children()}</main>
 <footer>
   <a href="/" aria-label="Executive ƒ(x)nctions home"><Wordmark compact /></a><span>
-    © Executive Functions LLC
+    © Executive Functions OH LLC
   </span><Contact />
   <nav aria-label="Footer">
     {#each data.nav as link}<a href={link.url}>{link.name}</a>{/each}
