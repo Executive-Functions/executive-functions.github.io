@@ -1,0 +1,248 @@
+:root {
+  --violet: #630fbf;
+  --ice: #dde8e8;
+  --slate: #2b4749;
+  --green: #05a34c;
+  --blue: #109ae5;
+  --mark-face: 'Noto Sans Variable', sans-serif;
+  --mark-style: normal;
+  --gutter: 6vw;
+  --space: clamp(64px, 7vw, 144px);
+  font-family: 'Noto Sans Variable', sans-serif;
+  color: var(--ice);
+  background: var(--slate);
+  scroll-padding-top: 90px;
+}
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+p {
+  margin: 0;
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.22em;
+}
+a:hover {
+  text-decoration-thickness: 0.14em;
+}
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 5px;
+}
+.skip {
+  position: fixed;
+  left: 1em;
+  top: -100px;
+  z-index: 10;
+  background: white;
+  color: black;
+  padding: 1em;
+}
+.skip:focus {
+  top: 1em;
+}
+section,
+article {
+  padding: var(--space) var(--gutter);
+}
+.hero {
+  display: grid;
+  grid-template-columns: 36% 64%;
+  align-items: center;
+  padding-top: 35vw;
+  padding-bottom: 5vw;
+  position: relative;
+}
+h1,
+h2 {
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+}
+.hero h1 {
+  text-align: right;
+  font-size: 5.55vw;
+  line-height: 1.09;
+}
+small {
+  font-size: 0.84em;
+}
+.intro {
+  border-left: 3px solid var(--blue);
+  padding-left: 1.55vw;
+  font-weight: 300;
+  font-size: 1.55vw;
+}
+.intro p {
+  font-size: 2.12vw;
+  line-height: 1.4;
+  margin-bottom: 0.35em;
+}
+.explore {
+  position: absolute;
+  bottom: 5vw;
+  left: var(--gutter);
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  text-decoration: none;
+  font-size: clamp(16px, 1.28vw, 23px);
+}
+.explore svg {
+  color: var(--blue);
+}
+.explore:hover {
+  text-decoration: underline;
+}
+h2 {
+  font-size: clamp(34px, 3.9vw, 76px);
+  margin-bottom: var(--size-8);
+}
+p,
+li,
+.prose {
+  font-size: clamp(18px, 1.5vw, 26px);
+  line-height: 1.65;
+}
+p + p {
+  margin-top: 1em;
+}
+.split {
+  display: grid;
+  grid-template-columns: 42% 50%;
+  gap: 8%;
+  border-top: 1px solid #dde8e84a;
+  margin: 0 var(--gutter);
+  padding-inline: 0;
+}
+.divider {
+  position: relative;
+  background: var(--ice);
+  --plane: var(--slate);
+  height: 13vw;
+  --flat: 7.8vw;
+  --rise: 7.8vw;
+  --drop: 5.2vw;
+  --start: 10.66vw;
+  --end: 84vw;
+  transform: scaleX(-1);
+}
+.light,
+article {
+  background: var(--ice);
+  color: var(--slate);
+}
+.light h2,
+article h1,
+.prose a {
+  color: var(--violet);
+}
+.more {
+  display: inline-block;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+.about {
+  margin: 0 var(--gutter) var(--space);
+}
+article {
+  min-height: 80vh;
+  padding-top: calc(84px + var(--space));
+  overflow-wrap: anywhere;
+}
+article h1 {
+  font-size: clamp(48px, 7.4vw, 140px);
+  margin-bottom: 0.75em;
+}
+.prose {
+  max-width: 65ch;
+}
+.prose h2 {
+  font-size: 1.6em;
+  margin: 1.65em 0 0.6em;
+}
+.prose img {
+  max-width: 100%;
+}
+pre,
+table {
+  display: block;
+  max-width: 100%;
+  overflow: auto;
+}
+pre {
+  padding: 1em;
+  background: var(--slate);
+  color: var(--ice);
+}
+td,
+th {
+  padding: 0.5em;
+  border-bottom: 1px solid;
+}
+footer,
+footer nav {
+  display: flex;
+  align-items: center;
+  gap: var(--size-6);
+  flex-wrap: wrap;
+}
+footer {
+  padding: var(--size-8) var(--gutter);
+  border-top: 1px solid #dde8e84a;
+}
+footer nav {
+  margin-left: auto;
+}
+footer > a {
+  font-size: 28px;
+  text-decoration: none;
+}
+@media (max-width: 899px) {
+  article {
+    padding-top: var(--space);
+  }
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 42px;
+    padding-top: 7vw;
+    padding-bottom: 52px;
+  }
+  .hero h1 {
+    font-size: 8.75vw;
+    align-self: flex-end;
+    order: -1;
+  }
+  .intro {
+    padding-left: 16px;
+    font-size: clamp(16px, 3vw, 21px);
+  }
+  .intro p {
+    font-size: 1.3em;
+  }
+  .explore {
+    position: static;
+  }
+  .split {
+    display: block;
+  }
+  footer nav {
+    width: 100%;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  article {
+    animation: enter 0.2s ease-out;
+  }
+  @keyframes enter {
+    from {
+      opacity: 0.7;
+    }
+  }
+}
