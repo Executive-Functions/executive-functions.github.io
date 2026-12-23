@@ -59,8 +59,8 @@
           time. Repeat them every day, across a team, and the cost adds up.
         </p>
         <p>
-          We look for the work people do just to keep a process running. Sometimes a small tool that
-          removes one repeated task gives people more room to think.
+          We look for the friction points people accept as unavoidable. 
+          Sometimes all it takes is one small tool to make an entire workflow more productive.
         </p>
       </div>
     </section>
