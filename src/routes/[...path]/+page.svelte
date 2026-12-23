@@ -52,7 +52,7 @@
       </a>
     </section>
     <section id="philosophy" class="split">
-      <h2>Continuation of principle, not precedent.</h2>
+      <h2>Right-sized solutions for everyday burdens</h2>
       <div>
         <p>
           A system can work and still waste time. A few extra steps might barely register the first
