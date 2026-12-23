@@ -128,7 +128,7 @@ p + p {
 }
 .divider {
   position: relative;
-  background: var(--ice);
+  background: var(--charcoal-slate);
   --plane: var(--slate);
   height: 13vw;
   --flat: 7.8vw;
@@ -140,13 +140,13 @@ p + p {
 }
 .light,
 article {
-  background: var(--ice);
-  color: var(--slate);
+  background: var(--charcoal-slate);
+  color: var(--ice);
 }
 .light h2,
 article h1,
 .prose a {
-  color: var(--violet);
+  color: var(--ice);
 }
 .more {
   display: inline-block;
