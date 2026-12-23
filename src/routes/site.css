@@ -137,7 +137,7 @@ p + p {
   --start: 10.66vw;
   --end: 84vw;
   transform: scaleX(-1);
-  margin-block-start: 1px;
+  margin-block-start: 2px;
 }
 .light,
 article {
