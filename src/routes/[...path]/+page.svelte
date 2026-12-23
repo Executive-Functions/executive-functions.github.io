@@ -60,7 +60,7 @@
         </p>
         <p>
           We look for the friction points people accept as unavoidable. 
-          Sometimes all it takes is one small tool to make an entire workflow more productive.
+          Sometimes all it takes is one well-placed change to make an entire workflow more productive.
         </p>
       </div>
     </section>
