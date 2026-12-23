@@ -1,11 +1,11 @@
 <section class="purpose">
   <div>
     <h2>Mission</h2>
-    <p>Create software that reduces the burden on executive functioning.</p>
+    <p>To create and deliver software solutions that reduce the burden of planning and decision-making and empower people and organizations to be more intentional about their choices.</p>
   </div>
   <div>
     <h2>Vision</h2>
-    <p>A world in which everyone is empowered to be the CEO of their own life.</p>
+    <p>A world in which <strong><u>Everyone</u></strong> is empowered to be the CEO of their own life.</p>
   </div>
 </section>
 
